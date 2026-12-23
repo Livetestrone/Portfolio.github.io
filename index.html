@@ -5,6 +5,8 @@
             My PortFolio
         </title>
         <link rel="stylesheet" href="style.css"/>
+        <link rel="stylesheet" href="carasel.css"/>
+        
         <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=MonteCarlo&family=Rubik+Pixels&display=swap" rel="stylesheet">
@@ -35,42 +37,98 @@
             
         </header>
         <section id="home" class="home">
+            <div class="left">
+
+
+            
             <h3>Benjamin Wang</h3>
             <h4>Game Developer</h4>
             <p>lorem ipsum dolor sit amet consectetuer adipiscing elitlorem ipsum dolor sit amet consectetuer adipiscing elitlorem ipsum dolor sit amet consectetuer adipiscing elitlorem ipsum dolor sit amet consectetuer adipiscing elit</p>
             <aboutlinks>
-                    <img class="github" src="/Images/githubIcon.svg"/>
-                    <img class="linkedin" src="/Images/linkdn.svg"/>
+                    <div class="github"> </div>
+                    <div class="linkedin"></div>
             </aboutlinks>
+            </div>
+            <div class="right-background">
+                
+            
+            <div class="right">
+            right right right
+            
+
+            </div>
+            </div>
         </section>
         <section id="about" class="about">
             <h2>About Me</h2>
-            <p>Write About Me Later</p>
+            <p>lorem ipsum dolor sit amet consectetuer adipiscing elitlorem ipsum dolor sit amet consectetuer adipiscing elit lorem ipsum dolor sit amet consectetuer adipiscing elitlorem ipsum dolor sit amet consectetuer adipiscing elit lorem ipsum dolor sit amet consectetuer adipiscing elitlorem ipsum dolor sit amet consectetuer adipiscing elitlorem ipsum dolor sit amet consectetuer adipiscing elit</p>
         </section>
-        <section id="projects" class="projects">
+        <section id="projects">
             <h2>Projects</h2>
-            <div class="projects">
-                <div class="project">
-                    <h3>Project 1</h3>
-                    <p>
-                        something
-                    </p>
-                </div>
-                <div class="project">
-                    <h3>Project 2</h3>
-                    <p>
-                        something
-                    </p>
-                </div>
-                <div class="project">
-                    <h3>Project 3</h3>
-                    <p>
-                        something
-                    </p>
-                </div>
-                
-            </div>
-        </section>
+
+<div class="carousel" aria-label="Gallery">
+  <ol class="carousel__viewport">
+    <li id="carousel__slide1"
+        tabindex="0"
+        class="carousel__slide">
+      <div class="carousel__snapper">
+        <a href="#carousel__slide4"
+           class="carousel__prev">Go to last slide</a>
+        <a href="#carousel__slide2"
+           class="carousel__next">Go to next slide</a>
+      </div>
+    </li>
+    <li id="carousel__slide2"
+        tabindex="0"
+        class="carousel__slide">
+      <div class="carousel__snapper"></div>
+      <a href="#carousel__slide1"
+         class="carousel__prev">Go to previous slide</a>
+      <a href="#carousel__slide3"
+         class="carousel__next">Go to next slide</a>
+    </li>
+    <li id="carousel__slide3"
+        tabindex="0"
+        class="carousel__slide">
+      <div class="carousel__snapper"></div>
+      <a href="#carousel__slide2"
+         class="carousel__prev">Go to previous slide</a>
+      <a href="#carousel__slide4"
+         class="carousel__next">Go to next slide</a>
+    </li>
+    <li id="carousel__slide4"
+        tabindex="0"
+        class="carousel__slide">
+      <div class="carousel__snapper"></div>
+      <a href="#carousel__slide3"
+         class="carousel__prev">Go to previous slide</a>
+      <a href="#carousel__slide1"
+         class="carousel__next">Go to first slide</a>
+    </li>
+  </ol>
+  <aside class="carousel__navigation">
+    <ol class="carousel__navigation-list">
+      <li class="carousel__navigation-item">
+        <a href="#carousel__slide1"
+           class="carousel__navigation-button">Go to slide 1</a>
+      </li>
+      <li class="carousel__navigation-item">
+        <a href="#carousel__slide2"
+           class="carousel__navigation-button">Go to slide 2</a>
+      </li>
+      <li class="carousel__navigation-item">
+        <a href="#carousel__slide3"
+           class="carousel__navigation-button">Go to slide 3</a>
+      </li>
+      <li class="carousel__navigation-item">
+        <a href="#carousel__slide4"
+           class="carousel__navigation-button">Go to slide 4</a>
+      </li>
+    </ol>
+  </aside>
+</div>
+</section>
+
         <section id="contact">
             <h2>
                 Contact Me
@@ -83,8 +141,8 @@
              <footerbox class="second_footerbox">
                 <h3>Follow Me</h3>
                 <socials>
-                    <img class="github" src="/Images/githubIcon.svg"/>
-                    <img class="linkedin" src="/Images/linkdn.svg"/>
+                    <div class="github"> </div>
+                    <div class="linkedin"></div>
                 </socials>
             </footerbox>
              <footerbox><p>&copy; 2026 all rights reserved</p></footerbox>
