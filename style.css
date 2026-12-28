@@ -209,6 +209,10 @@ socials{
     /* background-color: green; */
     flex:5;
 }
+.projects-section{
+    width: 90%;
+    padding-left: 5%;
+}
 :root {
     --main-bg-colour: rgb(21, 21, 21);
     --primary-colour: #03d6fc;

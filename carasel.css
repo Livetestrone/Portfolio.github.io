@@ -50,28 +50,7 @@
   font-family: 'Lato', sans-serif;
 } */
 
-* {
-  box-sizing: border-box;
-  scrollbar-color: transparent transparent; /* thumb and track color */
-  scrollbar-width: 0px;
-}
 
-*::-webkit-scrollbar {
-  width: 0;
-}
-
-*::-webkit-scrollbar-track {
-  background: transparent;
-}
-
-*::-webkit-scrollbar-thumb {
-  background: transparent;
-  border: none;
-}
-
-* {
-  -ms-overflow-style: none;
-}
 
 ol, li {
   list-style: none;
@@ -105,6 +84,9 @@ ol, li {
   width: 100%;
   background-color: #f99;
   counter-increment: item;
+      margin: 0px 10px;
+    border-radius: 10px;
+
 }
 
 .carousel__slide:nth-child(even) {
