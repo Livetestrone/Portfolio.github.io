@@ -7,6 +7,7 @@ section{
     padding-left: 15px;
     padding-top: 50px;
     padding-bottom: 50px;
+    
 }
 
 
@@ -62,7 +63,12 @@ body {
     border-radius: 8px;
     flex: 1;
 }
-
+.about
+{
+    background-color: var(--nav-background-color);
+    margin: 30px 0px  30px 30px;
+    border-radius: 50px 0px 0px 50px;
+}
 section h2{
     padding-bottom: 20px;
     text-align: center;
@@ -181,21 +187,27 @@ socials{
 }
 .full-aboutme
 {
-    height: 100px;
+    height: 250px;
     display: flex;
     width:100%;
 }
 .left-aboutme
 {
+    min-height: 250px;
     height:100%;
-    background-color: aquamarine;
+    /* background-color: aquamarine; */
     flex:2;
+}
+.profilepicture
+{
+    padding-left: 30px;
+    height: 250px;
 }
 .right-aboutme
 {
     height:100%;
-    background-color: green;
-    flex:3;
+    /* background-color: green; */
+    flex:5;
 }
 :root {
     --main-bg-colour: rgb(21, 21, 21);
